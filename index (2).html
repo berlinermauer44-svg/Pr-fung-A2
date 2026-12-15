@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختبار Goethe-Zertifikat A2 الإلكتروني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header id="bar" hidden>
+<div class="bar-in"><span class="tm"><small>الوقت المتبقي</small><b id="timer">--:--</b></span>
+<span class="pg"><small>تمت الإجابة على <b id="cnt">0</b> من <b id="tot">40</b></small><span id="prog"><i></i></span></span>
+<span class="vl"><small>المخالفات</small><b><span id="viol">0</span>/3</b></span></div></header>
+<main>
+<section id="start"><div class="hero"><p class="brand">Goethe-Zertifikat <span>A2</span></p>
+<h1>اختبار تجريبي كامل<br>القراءة والاستماع</h1>
+<ul class="facts"><li><b>40</b> سؤالاً</li><li><b id="dur">60</b> دقيقة</li><li><b>3</b> تحذيرات كحد أقصى</li></ul>
+<p class="note">لا تغادر هذه الصفحة أثناء الاختبار. يُسلَّم الاختبار تلقائياً عند انتهاء الوقت أو بعد المخالفة الثالثة.</p></div>
+<form id="f" class="panel"><h2>بيانات الطالب</h2>
+<label>الاسم الكامل<input id="name" required autocomplete="name"></label>
+<label>رقم الطالب<input id="sid" required></label>
+<label>البريد الإلكتروني<input id="email" type="email" required autocomplete="email"></label>
+<p id="msg" class="err" role="alert"></p><button class="btn">ابدأ الاختبار</button>
+<a href="#admin" class="small">دخول المشرف</a></form></section>
+<section id="exam" hidden><div id="qs"></div><button id="submit" class="btn big">تسليم الاختبار</button></section>
+<section id="result" class="panel" hidden></section>
+<section id="admin" class="panel" hidden><h1>لوحة المشرف</h1>
+<form id="af"><input id="apass" type="password" placeholder="كلمة المرور" required><button class="btn">دخول</button></form>
+<div id="abody" hidden><button id="csv" class="btn">تصدير CSV</button><div class="wrap"><table id="tbl"></table></div></div>
+<a href="#" class="small">العودة إلى صفحة البداية</a></section>
+</main><script src="script.js"></script></body></html>
